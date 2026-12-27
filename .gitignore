@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+t_ecd_small/
+*.parquet
+*.pq
+
+# Cache
+.cache/
+.huggingface/
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
